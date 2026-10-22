@@ -192,6 +192,13 @@
 ||ffmpeg-api.com^
 ||salivity.github.io^
 ||techlekh.com^
+||scenekids.com^
+||sysadminsage.com^
+||electricalflux.com^
+||frameandfocal.com^
+||techietory.com^
+||historyandmystery.org^
+||encause.fr^
 ||www.otsnews.co.uk^
 ||newspatrolling.com^
 ||theukpost.co.uk^

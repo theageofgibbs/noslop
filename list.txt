@@ -203,6 +203,13 @@
 ||ffmpeg-api.com^$doc,reason="AI slop"
 ||salivity.github.io^$doc,reason="AI slop"
 ||techlekh.com^$doc,reason="AI slop"
+||scenekids.com^$doc,reason="AI slop"
+||sysadminsage.com^$doc,reason="AI slop"
+||electricalflux.com^$doc,reason="AI slop"
+||frameandfocal.com^$doc,reason="AI slop"
+||techietory.com^$doc,reason="AI slop"
+||historyandmystery.org^$doc,reason="AI slop"
+||encause.fr^$doc,reason="AI slop"
 
 ! Reading file ./src/sheets/5.json
 ||www.otsnews.co.uk^$doc,reason="AI slop"
