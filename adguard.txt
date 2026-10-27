@@ -196,6 +196,7 @@
 ||historyandmystery.org^
 ||encause.fr^
 ||deepseek.com.pk^
+||skyboundchess.com^
 ||www.otsnews.co.uk^
 ||newspatrolling.com^
 ||theukpost.co.uk^
